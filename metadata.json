@@ -1,0 +1,6 @@
+{
+  "name": "Asesmen Diagnostik MI",
+  "description": "Sistem Asesmen Diagnostik Literasi & Numerasi Madrasah Ibtidaiyah (MI) berbasis AI untuk otomatisasi generate soal, analisis laporan, dan rekomendasi program kerja strategis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
